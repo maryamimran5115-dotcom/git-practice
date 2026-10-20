@@ -1,1 +1,2 @@
 I am learning Git and GitHub.
+Today I am practicing Git commits.
